@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/_Portafolio-6f5ef9?style=for-the-badge&logo=github&logoColor=white" height="40"/>
   </a>
   &nbsp;
-  <a href="https://baac007.github.io/Curriculum25/CV.html">
+  <a href="https://baac007.github.io/Curriculum25/">
     <img src="https://img.shields.io/badge/_Currículum-6f5ef9?style=for-the-badge&logo=readthedocs&logoColor=white" height="40"/>
   </a>
 </p>
